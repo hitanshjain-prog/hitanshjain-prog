@@ -224,7 +224,6 @@
 
 <br /><br />
 
-<!-- snake: add setup/snake.yml as .github/workflows/snake.yml, then put the snake <picture> back here -->
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
