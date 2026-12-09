@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; }
+    .sans { font-family: 'Segoe UI',Helvetica,Arial,sans-serif; }
+    .card { animation: up 0.6s both; }
+    .k1 { animation-delay: 0.1s; } .k2 { animation-delay: 0.3s; } .k3 { animation-delay: 0.5s; } .k4 { animation-delay: 0.7s; }
+    .glow { animation: glow 3s ease-in-out infinite; }
+    @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes glow { 0%,100% { stroke-opacity: 0.35; } 50% { stroke-opacity: 1; } }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="378" rx="18" fill="#060913" stroke="#1A2E47" stroke-width="2"/>
+  <text class="mono" x="40" y="50" font-size="13" fill="#00F5FF">SEC.04 // TECH ARSENAL</text>
+  <text class="sans" x="40" y="88" font-size="30" font-weight="800" fill="#F8FAFC">MY TOOLKIT<tspan fill="#FF2A6D">.</tspan></text>
+  <text class="sans" x="1160" y="88" text-anchor="end" font-size="14" fill="#64748B">what I build with, day to day</text>
+
+  <!-- card 1: languages -->
+  <g class="card k1">
+    <rect class="glow" x="40" y="116" width="260" height="230" rx="14" fill="#0B1224" stroke="#00F5FF" stroke-width="1.5"/>
+    <text class="mono" x="62" y="148" font-size="13" fill="#00F5FF">01 · LANGUAGES</text>
+    <g class="mono" font-size="15" fill="#E2E8F0">
+      <rect x="62" y="166" width="216" height="34" rx="8" fill="#12213A"/><circle cx="82" cy="183" r="6" fill="#3776AB"/><text x="98" y="188">Python</text>
+      <rect x="62" y="208" width="216" height="34" rx="8" fill="#12213A"/><circle cx="82" cy="225" r="6" fill="#00599C"/><text x="98" y="230">C / C++</text>
+      <rect x="62" y="250" width="216" height="34" rx="8" fill="#12213A"/><circle cx="82" cy="267" r="6" fill="#F7DF1E"/><text x="98" y="272">JavaScript</text>
+      <rect x="62" y="292" width="216" height="34" rx="8" fill="#12213A"/><circle cx="82" cy="309" r="6" fill="#3178C6"/><text x="98" y="314">TypeScript</text>
+    </g>
+  </g>
+
+  <!-- card 2: web -->
+  <g class="card k2">
+    <rect class="glow" x="320" y="116" width="260" height="230" rx="14" fill="#0B1224" stroke="#A855F7" stroke-width="1.5"/>
+    <text class="mono" x="342" y="148" font-size="13" fill="#C084FC">02 · WEB</text>
+    <g class="mono" font-size="15" fill="#E2E8F0">
+      <rect x="342" y="166" width="216" height="34" rx="8" fill="#12213A"/><circle cx="362" cy="183" r="6" fill="#E34F26"/><text x="378" y="188">HTML5</text>
+      <rect x="342" y="208" width="216" height="34" rx="8" fill="#12213A"/><circle cx="362" cy="225" r="6" fill="#1572B6"/><text x="378" y="230">CSS3</text>
+      <rect x="342" y="250" width="216" height="34" rx="8" fill="#12213A"/><circle cx="362" cy="267" r="6" fill="#38BDF8"/><text x="378" y="272">Tailwind CSS</text>
+      <rect x="342" y="292" width="216" height="34" rx="8" fill="#12213A"/><circle cx="362" cy="309" r="6" fill="#61DAFB"/><text x="378" y="314">React</text>
+    </g>
+  </g>
+
+  <!-- card 3: AI -->
+  <g class="card k3">
+    <rect class="glow" x="600" y="116" width="260" height="230" rx="14" fill="#0B1224" stroke="#FF2A6D" stroke-width="1.5"/>
+    <text class="mono" x="622" y="148" font-size="13" fill="#FF6B9A">03 · AI &amp; DATA</text>
+    <g class="mono" font-size="15" fill="#E2E8F0">
+      <rect x="622" y="166" width="216" height="34" rx="8" fill="#12213A"/><circle cx="642" cy="183" r="6" fill="#FF2A6D"/><text x="658" y="188">GenAI / LLM APIs</text>
+      <rect x="622" y="208" width="216" height="34" rx="8" fill="#12213A"/><circle cx="642" cy="225" r="6" fill="#4DABCF"/><text x="658" y="230">NumPy</text>
+      <rect x="622" y="250" width="216" height="34" rx="8" fill="#12213A"/><circle cx="642" cy="267" r="6" fill="#003B57"/><text x="658" y="272">SQLite</text>
+      <rect x="622" y="292" width="216" height="34" rx="8" fill="#12213A"/><circle cx="642" cy="309" r="6" fill="#3ECF8E"/><text x="658" y="314">Supabase</text>
+    </g>
+  </g>
+
+  <!-- card 4: tools -->
+  <g class="card k4">
+    <rect class="glow" x="880" y="116" width="280" height="230" rx="14" fill="#0B1224" stroke="#39FF88" stroke-width="1.5"/>
+    <text class="mono" x="902" y="148" font-size="13" fill="#39FF88">04 · TOOLS</text>
+    <g class="mono" font-size="15" fill="#E2E8F0">
+      <rect x="902" y="166" width="236" height="34" rx="8" fill="#12213A"/><circle cx="922" cy="183" r="6" fill="#F05032"/><text x="938" y="188">Git &amp; GitHub</text>
+      <rect x="902" y="208" width="236" height="34" rx="8" fill="#12213A"/><circle cx="922" cy="225" r="6" fill="#007ACC"/><text x="938" y="230">VS Code</text>
+      <rect x="902" y="250" width="236" height="34" rx="8" fill="#12213A"/><circle cx="922" cy="267" r="6" fill="#FFFFFF"/><text x="938" y="272">Vercel</text>
+      <rect x="902" y="292" width="236" height="34" rx="8" fill="#12213A"/><circle cx="922" cy="309" r="6" fill="#D97757"/><text x="938" y="314">AI coding tools</text>
+    </g>
+  </g>
+</svg>

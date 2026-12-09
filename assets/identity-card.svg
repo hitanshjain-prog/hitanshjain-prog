@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; }
+    .sans { font-family: 'Segoe UI',Helvetica,Arial,sans-serif; }
+    .row { animation: up 0.6s both; }
+    .r1 { animation-delay: 0.2s; } .r2 { animation-delay: 0.4s; } .r3 { animation-delay: 0.6s; }
+    .r4 { animation-delay: 0.8s; } .r5 { animation-delay: 1s; } .r6 { animation-delay: 1.2s; }
+    .bar { animation: grow 1.6s 0.6s ease-out both; transform-origin: left; }
+    .dot { animation: blink 1.4s infinite; }
+    @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes grow { from { transform: scaleX(0); } }
+    @keyframes blink { 50% { opacity: 0.2; } }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="398" rx="18" fill="#060913" stroke="#1A2E47" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="44" rx="18" fill="#0B1224"/>
+  <rect x="1" y="30" width="1198" height="15" fill="#0B1224"/>
+  <circle cx="30" cy="23" r="6" fill="#FF2A6D"/><circle cx="50" cy="23" r="6" fill="#F5C542"/><circle cx="70" cy="23" r="6" fill="#39FF88"/>
+  <text class="mono" x="600" y="28" text-anchor="middle" font-size="13" fill="#64748B">SEC.01 // the_human_behind_the_code.md</text>
+
+  <!-- left: intro -->
+  <g class="row r1">
+    <text class="mono" x="50" y="92" font-size="13" fill="#00F5FF">// IDENTITY</text>
+    <text class="sans" x="50" y="132" font-size="34" font-weight="800" fill="#F8FAFC">Hey, I'm Hitansh <tspan fill="#FF2A6D">.</tspan></text>
+  </g>
+  <g class="row r2 sans" font-size="17" fill="#CBD5E1">
+    <text x="50" y="172">A first-year engineering student learning to build</text>
+    <text x="50" y="198"><tspan fill="#00F5FF" font-weight="700">small, efficient, honest AI</tspan> — and a web that's</text>
+    <text x="50" y="224">light on the planet.</text>
+  </g>
+  <g class="row r3 sans" font-size="17" fill="#CBD5E1">
+    <text x="50" y="262">I love turning ideas into things people can actually</text>
+    <text x="50" y="288">click on — from AI dashboards to fun UI clones.</text>
+  </g>
+  <g class="row r4 mono" font-size="14">
+    <rect x="50" y="318" width="10" height="10" rx="5" fill="#39FF88" class="dot"/>
+    <text x="70" y="328" fill="#39FF88">Currently building: AERIS AI — air-quality intelligence</text>
+  </g>
+
+  <!-- right: stat block -->
+  <line x1="690" y1="80" x2="690" y2="360" stroke="#1A2E47" stroke-width="2"/>
+  <g class="mono" font-size="14">
+    <g class="row r2">
+      <text x="730" y="96" fill="#64748B">COURSE</text>
+      <text x="1150" y="96" text-anchor="end" fill="#E2E8F0">B.Tech CSE (AI)</text>
+    </g>
+    <g class="row r3">
+      <text x="730" y="132" fill="#64748B">YEAR</text>
+      <text x="1150" y="132" text-anchor="end" fill="#E2E8F0">1st · just getting started</text>
+    </g>
+    <g class="row r4">
+      <text x="730" y="168" fill="#64748B">BASE</text>
+      <text x="1150" y="168" text-anchor="end" fill="#E2E8F0">Pune, India</text>
+    </g>
+    <g class="row r5">
+      <text x="730" y="204" fill="#64748B">OFF-SCREEN</text>
+      <text x="1150" y="204" text-anchor="end" fill="#E2E8F0">music · gaming · fitness · nature</text>
+    </g>
+
+    <g class="row r6">
+      <text x="730" y="252" fill="#00F5FF">LEVEL-UP PROGRESS</text>
+      <text x="730" y="282" fill="#94A3B8" font-size="12">Web (HTML/CSS)</text>
+      <rect x="880" y="272" width="270" height="10" rx="5" fill="#12213A"/>
+      <rect class="bar" x="880" y="272" width="230" height="10" rx="5" fill="#00F5FF"/>
+      <text x="730" y="312" fill="#94A3B8" font-size="12">Python / C++</text>
+      <rect x="880" y="302" width="270" height="10" rx="5" fill="#12213A"/>
+      <rect class="bar" x="880" y="302" width="180" height="10" rx="5" fill="#A855F7"/>
+      <text x="730" y="342" fill="#94A3B8" font-size="12">AI / ML</text>
+      <rect x="880" y="332" width="270" height="10" rx="5" fill="#12213A"/>
+      <rect class="bar" x="880" y="332" width="110" height="10" rx="5" fill="#FF2A6D"/>
+    </g>
+  </g>
+</svg>

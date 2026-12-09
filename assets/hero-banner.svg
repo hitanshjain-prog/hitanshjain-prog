@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <!-- background grid -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#12213A" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F5FF"/>
+      <stop offset="0.5" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#FF2A6D"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0.2" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#00F5FF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#00F5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowP" cx="0.85" cy="0.8" r="0.5">
+      <stop offset="0" stop-color="#FF2A6D" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FF2A6D" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neon" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="380" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; }
+    .boot { fill: #39FF88; font-size: 14px; animation: show 0.3s both; }
+    .b1 { animation-delay: 0.2s; } .b2 { animation-delay: 0.6s; } .b3 { animation-delay: 1s; }
+    .name { animation: show 0.6s 1.4s both, flicker 6s 2.5s infinite; }
+        .chip { animation: show 0.5s both; }
+    .c1 { animation-delay: 2.4s; } .c2 { animation-delay: 2.6s; } .c3 { animation-delay: 2.8s; } .c4 { animation-delay: 3s; }
+    .scan { animation: scan 4s linear infinite; }
+    .cursor { animation: move 9s steps(44) infinite; }
+    .ring { transform-origin: 1000px 190px; animation: spin 18s linear infinite; }
+    .ring2 { transform-origin: 1000px 190px; animation: spin 12s linear infinite reverse; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .typing { animation: type 9s steps(40) infinite; }
+    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes scan { from { transform: translateY(-20px); } to { transform: translateY(400px); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes pulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes flicker { 0%,96%,100% { opacity: 1; } 97% { opacity: 0.4; } 98% { opacity: 1; } 99% { opacity: 0.6; } }
+    @keyframes type { 0% { width: 0; } 45%,85% { width: 540px; } 100% { width: 0; } }
+    @keyframes move { 0% { transform: translateX(0); } 45%,85% { transform: translateX(530px); } 100% { transform: translateX(0); } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="#060913"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <rect width="1200" height="380" fill="url(#glowC)"/>
+    <rect width="1200" height="380" fill="url(#glowP)"/>
+
+    <!-- boot lines -->
+    <text class="mono boot b1" x="60" y="62">&gt; booting HITANSH.EXE ...</text>
+    <text class="mono boot b2" x="60" y="84">&gt; loading modules: [python] [c++] [web] [ai] ......... OK</text>
+    <text class="mono boot b3" x="60" y="106">&gt; location: Pune, India  ·  status: learning &amp; building</text>
+
+    <!-- name -->
+    <g class="name">
+      <text class="mono" x="56" y="198" font-size="80" font-weight="800" fill="url(#name)" filter="url(#neon)" letter-spacing="2">HITANSH JAIN</text>
+    </g>
+
+    <!-- typing tagline -->
+    <svg x="60" y="218" width="540" height="34" class="typing" overflow="hidden">
+      <text class="mono" x="0" y="24" font-size="20" fill="#00F5FF">B.Tech CSE (AI) · Building small, honest AI</text>
+    </svg>
+    <rect class="cursor" x="60" y="222" width="11" height="26" fill="#00F5FF" opacity="0.8"/>
+
+    <!-- chips -->
+    <g class="mono" font-size="14">
+      <g class="chip c1"><rect x="60" y="284" width="150" height="34" rx="17" fill="#0B1224" stroke="#00F5FF"/><text x="135" y="306" text-anchor="middle" fill="#00F5FF">1st Year B.Tech</text></g>
+      <g class="chip c2"><rect x="222" y="284" width="140" height="34" rx="17" fill="#0B1224" stroke="#A855F7"/><text x="292" y="306" text-anchor="middle" fill="#C084FC">AI / ML Path</text></g>
+      <g class="chip c3"><rect x="374" y="284" width="160" height="34" rx="17" fill="#0B1224" stroke="#FF2A6D"/><text x="454" y="306" text-anchor="middle" fill="#FF6B9A">Web Developer</text></g>
+      <g class="chip c4"><rect x="546" y="284" width="150" height="34" rx="17" fill="#0B1224" stroke="#39FF88"/><text x="621" y="306" text-anchor="middle" fill="#39FF88">Green by design</text></g>
+    </g>
+
+    <!-- right side: neural orb -->
+    <circle cx="1000" cy="190" r="120" fill="none" stroke="#1A2E47"/>
+    <g class="ring"><circle cx="1000" cy="190" r="140" fill="none" stroke="#00F5FF" stroke-width="2" stroke-dasharray="6 14" opacity="0.6"/></g>
+    <g class="ring2"><circle cx="1000" cy="190" r="100" fill="none" stroke="#FF2A6D" stroke-width="2" stroke-dasharray="30 20" opacity="0.6"/></g>
+    <g stroke="#A855F7" stroke-width="1.2" opacity="0.7">
+      <line x1="950" y1="140" x2="1040" y2="130"/><line x1="950" y1="140" x2="960" y2="230"/>
+      <line x1="1040" y1="130" x2="1060" y2="210"/><line x1="960" y1="230" x2="1060" y2="210"/>
+      <line x1="1000" y1="185" x2="950" y2="140"/><line x1="1000" y1="185" x2="1040" y2="130"/>
+      <line x1="1000" y1="185" x2="960" y2="230"/><line x1="1000" y1="185" x2="1060" y2="210"/>
+      <line x1="1000" y1="185" x2="1010" y2="255"/><line x1="960" y1="230" x2="1010" y2="255"/>
+      <line x1="1060" y1="210" x2="1010" y2="255"/><line x1="930" y1="190" x2="950" y2="140"/>
+      <line x1="930" y1="190" x2="960" y2="230"/>
+    </g>
+    <g fill="#00F5FF" filter="url(#neon)">
+      <circle class="pulse" cx="1000" cy="185" r="8"/>
+      <circle cx="950" cy="140" r="5"/><circle cx="1040" cy="130" r="5"/>
+      <circle class="pulse" cx="960" cy="230" r="5" fill="#FF2A6D"/>
+      <circle cx="1060" cy="210" r="5"/><circle class="pulse" cx="1010" cy="255" r="5" fill="#39FF88"/>
+      <circle cx="930" cy="190" r="4" fill="#A855F7"/>
+    </g>
+    <text class="mono" x="1000" y="355" text-anchor="middle" font-size="12" fill="#64748B">[ NEURAL CORE · ONLINE ]</text>
+
+    <!-- scan line -->
+    <rect class="scan" x="0" y="0" width="1200" height="2" fill="#00F5FF" opacity="0.25"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="18" fill="none" stroke="#1A2E47"/>
+</svg>

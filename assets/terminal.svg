@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; font-size: 16px; }
+    .l { animation: show 0.1s both; }
+    .p { fill: #39FF88; } .c { fill: #00F5FF; } .o { fill: #CBD5E1; } .k { fill: #FF6B9A; } .m { fill: #C084FC; }
+    .l1 { animation-delay: 0.3s; }  .l2 { animation-delay: 0.9s; }  .l3 { animation-delay: 1.4s; }
+    .l4 { animation-delay: 2.0s; }  .l5 { animation-delay: 2.5s; }  .l6 { animation-delay: 2.7s; }
+    .l7 { animation-delay: 3.3s; }  .l8 { animation-delay: 3.8s; }  .l9 { animation-delay: 4.0s; }
+    .l10 { animation-delay: 4.6s; } .l11 { animation-delay: 5.1s; }
+    .cur { animation: show 0.1s 5.6s both, blink 1s 5.6s steps(1) infinite; }
+    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="428" rx="16" fill="#050810" stroke="#1A2E47" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="42" rx="16" fill="#0B1224"/>
+  <rect x="1" y="28" width="1198" height="15" fill="#0B1224"/>
+  <circle cx="30" cy="22" r="6" fill="#FF2A6D"/><circle cx="50" cy="22" r="6" fill="#F5C542"/><circle cx="70" cy="22" r="6" fill="#39FF88"/>
+  <text class="mono" x="600" y="27" text-anchor="middle" font-size="13" fill="#64748B" style="font-size:13px">hitansh@pune: ~ — zsh</text>
+
+  <g class="mono">
+    <text class="l l1" x="40" y="84"><tspan class="p">hitansh@pune</tspan><tspan class="o">:~$ </tspan><tspan class="c">whoami</tspan></text>
+    <text class="l l2 o" x="40" y="112">Hitansh Jain — B.Tech CSE (AI) student who builds things for the web.</text>
+
+    <text class="l l3" x="40" y="152"><tspan class="p">hitansh@pune</tspan><tspan class="o">:~$ </tspan><tspan class="c">cat current_mission.txt</tspan></text>
+    <text class="l l4 o" x="40" y="180"><tspan class="k">→</tspan> Ship AERIS AI: helping families breathe easier during winter smog.</text>
+
+    <text class="l l5" x="40" y="220"><tspan class="p">hitansh@pune</tspan><tspan class="o">:~$ </tspan><tspan class="c">ls ./learning</tspan></text>
+    <text class="l l6 m" x="40" y="248">machine-learning/   data-structures/   react/   system-design-basics/</text>
+
+    <text class="l l7" x="40" y="288"><tspan class="p">hitansh@pune</tspan><tspan class="o">:~$ </tspan><tspan class="c">echo $HOBBIES</tspan></text>
+    <text class="l l8 o" x="40" y="316">🎧 music   🎮 gaming   🏋️ fitness   🌿 nature</text>
+
+    <text class="l l9" x="40" y="356"><tspan class="p">hitansh@pune</tspan><tspan class="o">:~$ </tspan><tspan class="c">./open_to --list</tspan></text>
+    <text class="l l10 o" x="40" y="384"><tspan class="k">[✓]</tspan> collaborations   <tspan class="k">[✓]</tspan> hackathons   <tspan class="k">[✓]</tspan> internships   <tspan class="k">[✓]</tspan> open source</text>
+
+    <text class="l l11" x="40" y="418"><tspan class="p">hitansh@pune</tspan><tspan class="o">:~$ </tspan></text>
+    <rect class="cur" x="208" y="403" width="10" height="20" fill="#00F5FF"/>
+  </g>
+</svg>

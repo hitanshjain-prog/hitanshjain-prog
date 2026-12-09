@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="356" viewBox="0 0 600 356">
+  <defs>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#12213A"/></pattern>
+    <radialGradient id="r" cx="0.8" cy="0.2" r="0.7"><stop offset="0" stop-color="#39FF88" stop-opacity="0.25"/><stop offset="1" stop-color="#39FF88" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code',Consolas,monospace; }
+    .float { animation: f 4s ease-in-out infinite; }
+    .scan { animation: s 3s linear infinite; }
+    @keyframes f { 50% { transform: translateY(-8px); } }
+    @keyframes s { from { transform: translateY(0); } to { transform: translateY(356px); } }
+  </style>
+  <rect width="600" height="356" rx="16" fill="#060913"/>
+  <rect width="600" height="356" rx="16" fill="url(#g)"/>
+  <rect width="600" height="356" rx="16" fill="url(#r)"/>
+  <rect class="scan" x="0" y="0" width="600" height="2" fill="#39FF88" opacity="0.3"/>
+  <g class="float"><circle cx="490" cy="110" r="62" fill="#0B1224" stroke="#39FF88" stroke-width="2"/><text x="490" y="132" text-anchor="middle" font-size="60">🧮</text></g>
+  <text x="40" y="60" fill="#39FF88" font-size="14">&gt; ./calculator</text>
+  <text x="40" y="220" fill="#F8FAFC" font-size="36" font-weight="800">CLI CALCULATOR</text>
+  <text x="40" y="256" fill="#94A3B8" font-size="17">python in the terminal</text>
+  <rect x="40" y="300" width="90" height="30" rx="15" fill="#0B1224" stroke="#39FF88"/><text x="85.0" y="320" text-anchor="middle" fill="#39FF88" font-size="14">Python</text>
+  <rect x="1" y="1" width="598" height="354" rx="16" fill="none" stroke="#39FF88" stroke-opacity="0.6" stroke-width="2"/>
+</svg>
