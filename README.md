@@ -9,6 +9,7 @@
 <br />
 
 <a href="https://hitanshjain-prog.github.io/My_portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20LIVE%20SITE-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=00F5FF&labelColor=09101F" alt="Visit my portfolio" /></a>
+<a href="https://hitanshjain-prog.github.io/hitanshjain-prog/living-portrait/"><img src="https://img.shields.io/badge/LIVING%20ASCII%20PORTRAIT-OPEN-FFFFFF?style=for-the-badge&logo=gnometerminal&logoColor=FFFFFF&labelColor=000000" alt="Living ASCII portrait" /></a>
 <a href="https://www.linkedin.com/in/hitansh-jain-2aaa92415"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-A855F7?style=for-the-badge&logo=linkedin&logoColor=C084FC&labelColor=09101F" alt="LinkedIn" /></a>
 <a href="mailto:hittu.j.j@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY%20HELLO-FF2A6D?style=for-the-badge&logo=gmail&logoColor=FF2A6D&labelColor=09101F" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=hitanshjain-prog&label=PROFILE%20VIEWS&style=for-the-badge&color=39FF88&labelColor=09101F" alt="Profile views" />
